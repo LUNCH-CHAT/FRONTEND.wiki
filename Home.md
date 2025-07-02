@@ -1,7 +1,7 @@
 ## 프론트엔드 구성원
-| [강민서 ()](https://github.com/shooukie) |[이소민 (somin2352)](https://github.com/somin2352) | [장준영 ()](https://github.com/jam-jang) |
+| [강민서 (shooukie)](https://github.com/shooukie) |[이소민 (somin2352)](https://github.com/somin2352) | [장준영 (jam-jang)](https://github.com/jam-jang) |
 |:----------------------------------------:|:------------------------------------------------:|:----------------------------------------:|
-|![강민서의 프로필 이미지](https://avatars.githubusercontent.com/u/190581442?v=4)|![이소민의 프로필 이미지]()|![장준영의 프로필 이미지](https://avatars.githubusercontent.com/u/165284582?v=4)|
+|![강민서의 프로필 이미지](https://avatars.githubusercontent.com/u/190581442?v=4)|![이소민의 프로필 이미지](https://avatars.githubusercontent.com/u/164002759?v=4)|![장준영의 프로필 이미지](https://avatars.githubusercontent.com/u/165284582?v=4)|
 
 ## 데일리 스크럼
 ### 7월
