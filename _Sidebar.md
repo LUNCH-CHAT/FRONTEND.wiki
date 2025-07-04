@@ -1,5 +1,7 @@
 <details>
     <summary>데일리 스크럼</summary>
+
+- [7월4일](https://github.com/LUNCH-CHAT/FRONTEND/wiki/2025.07.04)
 </details>
 
 <details>
