@@ -6,6 +6,7 @@
 - [7월6일](https://github.com/LUNCH-CHAT/FRONTEND/wiki/2025.07.06)
 - [7월7일](https://github.com/LUNCH-CHAT/FRONTEND/wiki/2025.07.07)
 - [7월8일](https://github.com/LUNCH-CHAT/FRONTEND/wiki/2025.07.08)
+- [7월9일](https://github.com/LUNCH-CHAT/FRONTEND/wiki/2025.07.09)
 </details>
 
 <details>
